@@ -1,16 +1,25 @@
-# macOS
+# OS metadata
 .DS_Store
+Thumbs.db
 
 # Dependencies
 node_modules/
 
-# Environment and secrets
+# Environment variables and local secrets
 .env
-.env.*
-!.env.example
+.env.local
 
-# Temporary and editor files
-*.tmp
-*.swp
+# Build and output directories
+dist/
+build/
+
+# Logs
+*.log
+
+# Editor and temporary files
 .vscode/
 .idea/
+*.swp
+*.swo
+*~
+*.tmp
